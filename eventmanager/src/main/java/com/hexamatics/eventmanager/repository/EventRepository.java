@@ -1,0 +1,9 @@
+package com.hexamatics.eventmanager.repository;
+
+import com.hexamatics.eventmanager.model.Event;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface EventRepository extends JpaRepository<Event, Long> {
+}
